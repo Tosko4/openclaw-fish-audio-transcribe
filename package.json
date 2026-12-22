@@ -1,0 +1,17 @@
+{
+  "name": "openclaw-fish-audio-transcribe",
+  "version": "0.1.0",
+  "description": "Fish Audio speech-to-text provider for OpenClaw",
+  "type": "module",
+  "license": "MIT",
+  "files": ["dist/**", "openclaw.plugin.json", "README.md", "LICENSE"],
+  "peerDependencies": { "openclaw": ">=2026.12.15" },
+  "openclaw": {
+    "extensions": ["./dist/index.js"],
+    "compat": { "pluginApi": ">=2026.12.15" }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/"
+  }
+}

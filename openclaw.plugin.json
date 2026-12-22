@@ -1,0 +1,15 @@
+{
+  "id": "fish-audio-transcribe",
+  "name": "Fish Audio Transcribe",
+  "description": "Fish Audio speech-to-text for voice notes and audio attachments. Only used when you list a fish-audio model in tools.media.",
+  "categories": ["voice"],
+  "activation": { "onStartup": false },
+  "setup": {
+    "providers": [{ "id": "fish-audio", "envVars": ["FISH_API_KEY", "FISH_AUDIO_API_KEY"] }]
+  },
+  "contracts": { "mediaUnderstandingProviders": ["fish-audio"] },
+  "configSchema": { "type": "object", "additionalProperties": false, "properties": {} },
+  "mediaUnderstandingProviderMetadata": {
+    "fish-audio": { "capabilities": ["audio"], "defaultModels": { "audio": "transcribe-2-pro" } }
+  }
+}
