@@ -4,14 +4,36 @@
   "description": "Fish Audio speech-to-text provider for OpenClaw",
   "type": "module",
   "license": "MIT",
-  "files": ["dist/**", "openclaw.plugin.json", "README.md", "LICENSE"],
-  "peerDependencies": { "openclaw": ">=2026.12.15" },
+  "files": [
+    "dist/**",
+    "openclaw.plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "openclaw": ">=2026.12.15"
+  },
   "openclaw": {
-    "extensions": ["./dist/index.js"],
-    "compat": { "pluginApi": ">=2026.12.15" }
+    "extensions": [
+      "./dist/index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.12.15"
+    },
+    "build": {
+      "openclawVersion": "2026.12.15",
+      "bundledDist": false
+    },
+    "install": {
+      "minHostVersion": ">=2026.12.15"
+    }
   },
   "scripts": {
     "build": "node build.mjs",
     "test": "node --test test/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tosko4/openclaw-fish-audio-transcribe"
   }
 }
